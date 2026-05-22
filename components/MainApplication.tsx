@@ -4,6 +4,7 @@ type Props = {}
 
 export const MainApplication = (props: Props) => {
   return (
-    <div>MainApplication</div>
+    <div>MainApplication edit
+    </div>
   )
 }
